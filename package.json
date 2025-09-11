@@ -7,7 +7,7 @@
     "start": "node server.js",
     "server": "nodemon server.js"
   },
-  "author": "madhan",
+  "author": "mani",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.2",

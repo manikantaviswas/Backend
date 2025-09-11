@@ -13,7 +13,7 @@ app.use(cors({
 
 app.use(express.json());
 
-mongoose.connect('mongodb+srv://madhankarnekota:madhan111@cluster1.tqdy3xk.mongodb.net/studentHubDB?retryWrites=true&w=majority&appName=Cluster1')
+mongoose.connect('mongodb+srv://mani:mani111@cluster1.tqdy3xk.mongodb.net/studentHubDB?retryWrites=true&w=majority&appName=Cluster1')
   .then(() => console.log(' MongoDB Connected..'))
   .catch(err => console.log(' MongoDB Connection Error:', err));
 
